@@ -7,7 +7,7 @@ from datetime import date
 TOKEN = os.environ["BOT_TOKEN"]
 CHAT_ID = os.environ["B1_CHAT_ID"]
 
-with open("topics_365_b1.json", encoding="utf-8") as f:
+with open("topics_365_b1(1).json", encoding="utf-8") as f:
     topics = json.load(f)["topics"]
 
 today = date.today()
