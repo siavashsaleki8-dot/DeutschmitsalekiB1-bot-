@@ -19,4 +19,4 @@ jobs:
         env:
           BOT_TOKEN: ${{ secrets.BOT_TOKEN }}
           B1_CHAT_ID: ${{ secrets.B1_CHAT_ID }}
-        run: python bot_b1.py
+        run: python Bot_b1.py
